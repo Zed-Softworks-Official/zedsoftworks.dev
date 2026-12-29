@@ -1,6 +1,7 @@
 import {
     ArrowUpRight,
     CircuitBoard,
+    Gamepad2,
     RadioTower,
     SkipForward,
 } from 'lucide-react'
@@ -45,6 +46,15 @@ const projects: readonly Project[] = [
         eyebrow: 'Community / Open source',
         tags: ['DISCORD', 'TWITCH', 'OPEN SOURCE'],
         icon: SkipForward,
+    },
+    {
+        name: 'beeps quest',
+        description:
+            'The Fight To Be Tight. A pixel-art game that is coming soon. Until then, you can grab the Kickflip Kyles on the teaser site.',
+        href: 'https://beeps.quest/',
+        eyebrow: 'Game / Coming soon',
+        tags: ['GAME', 'PIXEL ART', 'COMING SOON'],
+        icon: Gamepad2,
     },
 ]
 
